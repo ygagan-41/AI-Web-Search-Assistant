@@ -4,10 +4,6 @@ An AI-powered web research assistant that searches the web, processes search res
 
 **Live Demo:** [AI Web Research Assistant](https://ai-web-search-assistant.onrender.com)
 
-## Application Preview
-
-![AI Web Research Assistant screenshot](assets/app-screenshot.webp)
-
 ## Features
 
 - **Live web search:** Uses Tavily to retrieve relevant web search results.
